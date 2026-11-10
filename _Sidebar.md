@@ -64,7 +64,6 @@
   * [The House of the Dead 4](./The-House-of-the-Dead-4)
   * [The House of the Dead 4 Special](./The-House-of-the-Dead-Special)
   * [The House of the Dead EX](./The-House-of-the-Dead-EX)  
-* [Model 2](./Model2)
 * **NAMCO ES3**
   * [Time Crisis 5](./Time-Crisis-5)  
 * **NAMCO ES4**
