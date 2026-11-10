@@ -47,6 +47,7 @@
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 |**`Local Save`**| **Location** |
+|-|-|
 |✔️|`\NVRAM\savegame\`|  
 |❌|`%userProfile%\AppData\LocalLow\Sarbakan\RabbidsShooter\savegame\`|
 

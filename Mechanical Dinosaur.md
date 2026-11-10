@@ -45,6 +45,7 @@
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 |**`Local Save`**| **Location** |
+|-|-|
 |✔️|`D:\AccountData.db`<br>`D:\RankData.db`<br>`D:\SettingData.db`|
 |❌|`\AccountData.db`<br>`\RankData.db`<br>`\SettingData.db`|
 

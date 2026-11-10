@@ -49,6 +49,7 @@
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 |**`Local Save`**| **Location** |
+|-|-|
 |✔️|`\PirateWar_Data\TopData.db`|
 |❌|`E:\Tools\TopData.db` or `\PirateWar_Data\TopData.db` |
 

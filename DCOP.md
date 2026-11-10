@@ -49,6 +49,7 @@ However, the original Setting button beeing <kbd>ESC</kbd> keyboard key, it has 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 |**`Local Save`**| **Location** |
+|-|-|
 |✔️|`\NVRAM\`|
 |❌|`%userProfile%\AppData\LocalLow\clairstyler _ Klockworks\DCOP\` |
 
