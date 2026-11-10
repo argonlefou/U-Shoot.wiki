@@ -23,8 +23,8 @@ For example, the command to run the PC version of "House of the Dead II" will be
 Note that just running `U-Shoot.exe` without any argument will just show the [GUI](#gui).
 <br>
 >To easily find the command for a specific game:  
-- Open U-Shoot GUI
-- Select a game in the list and keep the mouse cursor over the <img src="assets/icons/run.png" style="vertical-align: bottom;"> button to display a tooltip with the parameter  
+>- Open U-Shoot GUI
+>- Select a game in the list and keep the mouse cursor over the <img src="assets/icons/run.png" style="vertical-align: bottom;"> button to display a tooltip with the parameter  
 
 
 ### Optional commands
