@@ -4,7 +4,8 @@ Displays specific game options.
 Those options are saved in the corresponding `.xml` game file in the `/UserData/Games/` folder.  
 
 ### Most common options (non exhaustive list)
-
+|Option Name| Description | 
+|-|-|
 |NoCrosshair    | Check that option to remove the reticles from the game |  
 |Hide console   | Hide the DOS console created by some game/emulators on start |
 |X Scaling      | See [Custom Axis Scaling](#custom-axis-scaling)   |  
