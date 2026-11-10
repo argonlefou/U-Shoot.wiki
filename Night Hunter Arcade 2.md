@@ -40,7 +40,7 @@
  <img src="https://img.shields.io/badge/Original Resolution-1920 x 1080-blue?style=for-the-badge">
 
 >  ⚠️ Unity resolution settings : 
- * Changing the game resolution from it's original may causes graphics issues as well as aiming offsets (especially if the custom resolution is higher than the original one) as Unity games are usually not made to be scalable.
+> * Changing the game resolution from it's original may causes graphics issues as well as aiming offsets (especially if the custom resolution is higher than the original one) as Unity games are usually not made to be scalable.
  * When forcing the resolution once, Unity usually stores the last resolution in the registry and some games automatically use the registry data at boot to set resolution, so unchecking the `Force Resolution` option afterward may not necessary make the game use it's original resolution (game dependant)
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
