@@ -47,7 +47,6 @@
 
 |**`Local Save`**| **Location** |
 |-|-|
-|-|-|
 |✔️|`\NVRAM\savegame\`|
 |❌|`%userProfile%\AppData\LocalLow\Sarbakan\SquareEnix_TombRaider\savegame\`|
 
