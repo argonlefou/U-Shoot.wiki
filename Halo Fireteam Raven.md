@@ -12,7 +12,7 @@ as U-Shoot is only wrapping it to replace controls.**
 
 ⚠️That game only runs thanks to an unofficial X64 build of linuxloader emulator  
 Input support is part of U-Shoot and will allow control of gun buttons (Trigger, Grenade, Reload) for people having devices not working with the genuine loader config file.<br><br>
-For people having lighguns and beeing able to fully control the game with the Halo-Loader64 input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` [game option](#available-options)
+For people having lighguns and beeing able to fully control the game with the Halo-Loader64 input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` [game option](#-available-options)
 
 
 * Download and unpack the emulator and the rom files.
@@ -27,7 +27,7 @@ For people having lighguns and beeing able to fully control the game with the Ha
 
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to the game elf `game`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
 * Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 

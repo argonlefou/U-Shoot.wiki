@@ -28,7 +28,7 @@ as U-Shoot is only wrapping it to replace controls.**
 
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to the game elf `game`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
 * Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 

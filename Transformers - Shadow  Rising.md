@@ -15,7 +15,7 @@
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `Transformers2.exe`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
    <img src="assets/icons/settings.png" style="vertical-align: middle;"> Use `TEST Menu` tool to set game options
    

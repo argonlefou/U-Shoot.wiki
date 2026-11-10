@@ -15,7 +15,7 @@
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `PBX100-2-NA-MPR0-A63.exe`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
   
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Install unity plugin by clicking `Plugin Installation` button
   

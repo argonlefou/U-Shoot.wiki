@@ -15,7 +15,7 @@
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `qumo2.exe` or `qumo2_en.exe` (depending on the game version)
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
   
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Install unity plugin by clicking `Plugin Installation` button
   

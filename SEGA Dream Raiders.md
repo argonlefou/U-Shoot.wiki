@@ -25,7 +25,7 @@ as U-Shoot is using RConfig core and is wrapping controls around it.**
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `game.exe`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
 * Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 

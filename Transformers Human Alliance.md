@@ -18,7 +18,7 @@ as U-Shoot is using RConfig core and is wrapping controls around it.**
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `TF_Gun_R_Ring_dumped.exe`
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Use `TEST Menu` tool to set game options
   
