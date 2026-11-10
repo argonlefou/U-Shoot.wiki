@@ -1,6 +1,4 @@
-*** 
 ### Main program Wiki :
-
 ***
 * [Home](./Home)
 * [Installation / Update](./Installation)
