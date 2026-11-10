@@ -4,9 +4,9 @@
 <br>
 <img src="https://img.shields.io/badge/COMMAND---game=2Spicy.xml-blue?style=for-the-badge">
 <br><br>
-That game only has Outputs support, however U-Shoot will add the possibility to use a key to add Credits. 
+That game only has Outputs support, however U-Shoot will add the possibility to use a key to add Coins. 
 <br>   
-To be able to playwith credit, you first have to finish the campaign and unlock Director's Cut mode.  
+To be able to playwith credits, you first have to finish the campaign and unlock Director's Cut mode.  
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
