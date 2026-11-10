@@ -1,3 +1,4 @@
+
 ### Q: How to get a U-Shoot debug file ?
 - Run U-Shoot by a command line by adding the `-v` option. (example : `U-Shoot.exe -game=hod2pc -v`)
 - The log file will be present in U-Shoot main folder, the filename will be something like `Debug_2026-05-13_21-27-17.txt`
