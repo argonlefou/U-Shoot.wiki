@@ -24,4 +24,4 @@ To be able to playwith credits, you first have to finish the campaign and unlock
 Game data are located in `%APPDATA%\Sega\Typing of the Dead Overkill`
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
-- Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- Use [HotD-Tweaks](https://github.com/JamesIV4/HotD-Tweaks) to enhance the game (rendering, crosshairs removal...)
