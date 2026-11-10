@@ -106,7 +106,7 @@
   * [Blue Estate](./Blue-Estate)
   * [Bug Busters](./Bug-Busters)
   * [Colt's Wild West Shootout](./Colt-Wild-West-Shootout)
-  * [DCOP]
+  * [DCOP](./DCOP)
   * [Friction](./Friction)
   * [Heavy Fire Afghanistan](./Heavy----Fire-Afghanistan)
   * [Heavy Fire Shattered Spear](./Heavy-Fire----Shattered-Spear)  
