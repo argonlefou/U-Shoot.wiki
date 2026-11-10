@@ -87,7 +87,7 @@
   * [Transformer : Human Alliance](./Transformers-Human-Alliance)
 * **SEGA Nu**
   * [Luigi Mansion Arcade](./Luigi-Mansion-Arcade)  
-* [System 2X6](./System-2X6.md)
+* [System 2X6](./System-2X6)
 * **System 357**
   * [Dark Escape 4D](./Dark-Escape-4D)
   * [Deadstorm Pirates : Special Edition](./Deadstorm-Pirates-Special-Edition)
