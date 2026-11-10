@@ -30,7 +30,6 @@ as U-Shoot is using JConfig core and is wrapping controls around it.**
 
 ## <img src="assets/icons/32px/screen.png" style="vertical-align: bottom;"> Video
 - Game originally runs on a vertical display (720x1280), if full screen mode is selected in the game option, it will be automatically adjusted to run at the center of the screen.  
-<br>
 - Also, PhysiX drivers from NVIDIA need to be installed for that game to run without crashing at start.
 
 ## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
