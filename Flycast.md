@@ -1,28 +1,28 @@
 ![status](https://img.shields.io/badge/Inputs-NO-red?style=for-the-badge)
 ![status](https://img.shields.io/badge/Outputs-YES-brightgreen?style=for-the-badge)
 
-## <img src="/assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
+## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
 * Download and install Flycast emulator as you would normally. Map all your inputs in the emulator.
 
 * Open `U-Shoot.exe`, and select the wanted game in the GUI :
 
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set the path to your `flycast.exe` emulator. Any version or Flycast is supported (any future version also will be, as long as the author does not change some debug feature in the emulator)  
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to your `flycast.exe` emulator. Any version or Flycast is supported (any future version also will be, as long as the author does not change some debug feature in the emulator)  
   
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set the desired game `.zip` file path
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the desired game `.zip` file path
  
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
 
-* Start the game, either by the GUI button <img src="/assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line (see [U-Shoot command line parameter](#u-shoot-command-line-parameters)
+* Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line (see [U-Shoot command line parameter](#u-shoot-command-line-parameters)
 
-## <img src="/assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
+## <img src="assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
   * `Flycast options` : If you are using some custom commandline parameters to run Flycast (ex: `-config window:fullscreen=yes`)
 
-## <img src="/assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
+## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 Emulated game data (`TEST MENU` changes, etc..) are located in the `data` directory inside the emulator main folder  
 
-## <img src="/assets/icons/32px/script.png" style="vertical-align: bottom;"> U-Shoot command line parameters
+## <img src="assets/icons/32px/script.png" style="vertical-align: bottom;"> U-Shoot command line parameters
 
 <table>
   <tr align="center">

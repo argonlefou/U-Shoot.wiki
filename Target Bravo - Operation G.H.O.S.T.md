@@ -8,7 +8,7 @@
 >**⚠️ 🏆<br>All credits goes to Flybit (JConfig / RConfig author) for the RingWide and JVS emulation layer,  
 as U-Shoot is using RConfig core and is wrapping controls around it.**
 
-## <img src="/assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
+## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
 * Unzip the game files
 
@@ -19,15 +19,15 @@ as U-Shoot is using RConfig core and is wrapping controls around it.**
 
 * Open `U-Shoot.exe`, and select the game in the GUI :
 
-  <img src="/assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
+  <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
  
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `gs2.exe`
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `gs2.exe`
  
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
 
-* Start the game, either by the GUI button <img src="/assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
+* Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 
-## <img src="/assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
+## <img src="assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
   * `TEST Menu` : Run the TEST menu of the game, it's not possible to open it during the actual game
   * `Freeplay` : Enable FREEPLAY if checked
   * `Credits to Start` : Number of requested credits to start a new game
@@ -39,7 +39,7 @@ as U-Shoot is using RConfig core and is wrapping controls around it.**
   * `No Crosshair Patch` : Replace original crosshairs texture by invisible ones
   * `Red Blood Patch` : Replace original grayish blood texture by red ones
   
-## <img src="/assets/icons/32px/screen.png" style="vertical-align: bottom;"> Video
+## <img src="assets/icons/32px/screen.png" style="vertical-align: bottom;"> Video
 Fullscreen mode will not work unless the native game resolution (1024x600) is available on the system.  
 To achieve that, it's either possible to simply add a custom resolution (1024x600) to your screen with the AMD/NVIDIA software toolchain or to use DgVoodoo to fake it instead :
 - Under the `[General]` section of the file, set
@@ -56,13 +56,13 @@ ExtraEnumeratedResolutions          = 1024x600
 This will make the game believe that the needed resolution is available and stretch the display to fill the screen.  
 Then use DgVoodoo GUI to enhance/upscale DirectX graphics as wanted.
 
-## <img src="/assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
+## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 Game data (`TEST MENU` changes, etc..) are located in the `\sv` directory inside the game main folder
 
-## <img src="/assets/icons/32px/3d.png" style="vertical-align: bottom;"> Graphic enhancements : 
+## <img src="assets/icons/32px/3d.png" style="vertical-align: bottom;"> Graphic enhancements : 
 <img src="https://img.shields.io/badge/DgVoodoo_/_ReShade-D3D9.dll-brightgreen" height="24">
 
-## <img src="/assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
+## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Original reload system is active (by pointing the gun to the edges / out of screen), but the `RELOAD` input can be used if you want to use a specific reload button, or if the gun tracking does not detect out of screen positionning correctly.
 - To skip the noisy Adjust Sound Window at start, there are a couple of files to edit :
 

@@ -1,4 +1,4 @@
-<img src="/assets/Main_Window.png" style="vertical-align: center;">
+<img src="assets/Main_Window.png" style="vertical-align: center;">
 
 # Filters
 ### By Category
@@ -11,9 +11,9 @@ There is no `*` or special char, just keep empty to display all.
 # Game list
 Each game in the list is loaded from an xml file located in the `/Data/Templates/Games/` folder of U-Shoot.   
 On the right side of each game entry are the buttons allowing to :
-- <img src="/assets/icons/settings.png" style="vertical-align: center;"> Open the game [Options](./Game-Options) screen
-- <img src="/assets/icons/inputs.png" style="vertical-align: center;"> Open the game [Inputs](./Input-System) screen (if available)
-- <img src="/assets/icons/run.png" style="vertical-align: center;"> Start the game. Keeping the mouse pointer over the button will display a small tooltip with the game parameter to use in a command line.  
+- <img src="assets/icons/settings.png" style="vertical-align: center;"> Open the game [Options](./Game-Options) screen
+- <img src="assets/icons/inputs.png" style="vertical-align: center;"> Open the game [Inputs](./Input-System) screen (if available)
+- <img src="assets/icons/run.png" style="vertical-align: center;"> Start the game. Keeping the mouse pointer over the button will display a small tooltip with the game parameter to use in a command line.  
 
 # Default Inputs
 Those default inputs will be used by any game not having any entry added to the corresponding input name.

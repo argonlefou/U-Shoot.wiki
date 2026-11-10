@@ -1,14 +1,14 @@
 # Presentation
 
-<img src="/assets/Inputs_Window.png" style="vertical-align: bottom;">
+<img src="assets/Inputs_Window.png" style="vertical-align: bottom;">
 
 This Window can be displayed both from a specific game `Inputs` settings or from the main window [Default Inputs](Main-GUI-Window#default-inputs) button.
 
-| [Category](#input-category) | <img src="/assets/Inputs_Category.png" style="vertical-align: bottom;"> |  
-| [Input](#input-element) | <img src="/assets/Control_Empty.png" style="vertical-align: bottom;"> | 
-| [Entry](#entry-element) | <img src="/assets/Entry.png" style="vertical-align: bottom;"> | 
-| Save | <img src="/assets/Inputs_Save.png" style="vertical-align: bottom;"> | 
-| Cancel | <img src="/assets/Inputs_Cancel.png" style="vertical-align: bottom;"> | 
+| [Category](#input-category) | <img src="assets/Inputs_Category.png" style="vertical-align: bottom;"> |  
+| [Input](#input-element) | <img src="assets/Control_Empty.png" style="vertical-align: bottom;"> | 
+| [Entry](#entry-element) | <img src="assets/Entry.png" style="vertical-align: bottom;"> | 
+| Save | <img src="assets/Inputs_Save.png" style="vertical-align: bottom;"> | 
+| Cancel | <img src="assets/Inputs_Cancel.png" style="vertical-align: bottom;"> | 
 
 ## Input Category
 
@@ -24,25 +24,25 @@ Each Input element represents a button or an axis in the game.
 All buttons can have multiple entries registered, whereas `AXES` Input element can only have one and unique. 
 
 
-|Expand/Collapse button|<img src="/assets/icons/Empty.png" style="vertical-align: center;"> No entry has been added for that input.<br><img src="/assets/icons/Retracted.png" style="vertical-align: center;"> At least one entry has been added for that input, but the group is collapsed. Click it to expand.<br><img src="/assets/icons/Expanded.png" style="vertical-align: center;"> At least one entry has been added for that input. Click it to collapse the group.|  
-|<img src="/assets/icons/star.png" style="vertical-align: center;"><br>Default Value icon|  If displayed, this means that input already has at least one [Default Value](./Main-GUI-Window#default-inputs) set in the program.<br>Whether the Default Input contains plugged/unplugged/available devices is unknown.|  
+|Expand/Collapse button|<img src="assets/icons/Empty.png" style="vertical-align: center;"> No entry has been added for that input.<br><img src="assets/icons/Retracted.png" style="vertical-align: center;"> At least one entry has been added for that input, but the group is collapsed. Click it to expand.<br><img src="assets/icons/Expanded.png" style="vertical-align: center;"> At least one entry has been added for that input. Click it to collapse the group.|  
+|<img src="assets/icons/star.png" style="vertical-align: center;"><br>Default Value icon|  If displayed, this means that input already has at least one [Default Value](./Main-GUI-Window#default-inputs) set in the program.<br>Whether the Default Input contains plugged/unplugged/available devices is unknown.|  
 |Input Name| All registered input entries will be displayed below|  
-|<img src="/assets/icons/Add.png" style="vertical-align: center;"><br>Add entry button|Click to add an entry for that Input.
+|<img src="assets/icons/Add.png" style="vertical-align: center;"><br>Add entry button|Click to add an entry for that Input.
 
 ## Entry element
 
-|Device Type|<img src="/assets/icons/cursor.png" style="vertical-align: center;"> Regular mouse (relative positionning, will use window cursor position)<br><img src="/assets/icons/keyboard.png" style="vertical-align: center;"> Keyboard device<br><img src="/assets/icons/pistol.png" style="vertical-align: center;"> Mouse-based lightgun (Absolute positionning)<br><img src="/assets/icons/game-controller.png" style="vertical-align: center;"> Joypad/Gamepad based device| 
+|Device Type|<img src="assets/icons/cursor.png" style="vertical-align: center;"> Regular mouse (relative positionning, will use window cursor position)<br><img src="assets/icons/keyboard.png" style="vertical-align: center;"> Keyboard device<br><img src="assets/icons/pistol.png" style="vertical-align: center;"> Mouse-based lightgun (Absolute positionning)<br><img src="assets/icons/game-controller.png" style="vertical-align: center;"> Joypad/Gamepad based device| 
 |Entry description| Device name (when available) and selected button name |  
-|<img src="/assets/icons/Remove.png" style="vertical-align: center;"><br>Remove entry button|Click to remove the selected entry from the list for that Input |  
+|<img src="assets/icons/Remove.png" style="vertical-align: center;"><br>Remove entry button|Click to remove the selected entry from the list for that Input |  
 
 Grayed-out entries will be displayed when the corresponding hardware device is not found/unplugged from the system :  
-<img src="/assets/Missing_Entry.png" style="vertical-align: center;">
+<img src="assets/Missing_Entry.png" style="vertical-align: center;">
 <br><br>
 # BUTTON Input
 They are designed to act as a cabinet/panel/game controller switch, and each button Input can have multiple entries.  
 ## Adding an entry
 
-1. Click the "Add Entry" button <img src="/assets/icons/Add.png" style="vertical-align: center;">
+1. Click the "Add Entry" button <img src="assets/icons/Add.png" style="vertical-align: center;">
 2. Press the desired button on the device
 
 Repeat to add as many required Entry for each Input.
@@ -58,27 +58,27 @@ Also, `AXES` is a unique Input element for both X and Y axes, meaning the same h
 Adding a new one will only result in overwriting the previous one.  
 
 ### Regular mouse
-1. Click the "Add Entry" button <img src="/assets/icons/Add.png" style="vertical-align: center;">
+1. Click the "Add Entry" button <img src="assets/icons/Add.png" style="vertical-align: center;">
 2. Move the desired source device. U-Shoot  will add it to the `AXES` entry if the device has compatible hardware interface.
 3. Device name will simply be displayed and windows cursor position will be used.  
 
 ### Mouse-based Lightgun
-1. Click the "Add Entry" button <img src="/assets/icons/Add.png" style="vertical-align: center;">
+1. Click the "Add Entry" button <img src="assets/icons/Add.png" style="vertical-align: center;">
 2. Move the desired source device. U-Shoot  will add it to the `AXES` entry if the device has compatible hardware interface.
 3. Device name will simply be displayed and Raw Input absolute positionning data will be read from the device.  
 
 ### Gamepad / Joystick / Analog HID device
-1. Click the "Add Entry" button <img src="/assets/icons/Add.png" style="vertical-align: center;">
+1. Click the "Add Entry" button <img src="assets/icons/Add.png" style="vertical-align: center;">
 2. Move the desired source device. U-Shoot  will add it to the `AXES` entry if the device has compatible hardware interface.
-3. Device name will be displayed along with a <img src="/assets/icons/settings.png" style="vertical-align: bottom;"> Settings icon.
+3. Device name will be displayed along with a <img src="assets/icons/settings.png" style="vertical-align: bottom;"> Settings icon.
 4. Click this icon to configure [analog options](#analog-axes-settings)
 
 
 # Analog axes settings
-When selecting an Analog device as `AXES` controller, a <img src="/assets/icons/settings.png" style="vertical-align: bottom;"> Settings icon becomes available in the Input entry.  
+When selecting an Analog device as `AXES` controller, a <img src="assets/icons/settings.png" style="vertical-align: bottom;"> Settings icon becomes available in the Input entry.  
 Clicking it will show this window :
 <br><br>
-<img src="/assets/Analog_Settings.png" style="vertical-align: center;">
+<img src="assets/Analog_Settings.png" style="vertical-align: center;">
 <br>
 ## Select X/Y Axis
 When an analog device has many different available axes (multiple stick or potentiometers), use it to choose the corresponding one.  

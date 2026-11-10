@@ -1,4 +1,4 @@
-<img src="/assets/Game_Options.png">
+<img src="assets/Game_Options.png">
 <br>
 Displays specific game options.  
 Those options are saved in the corresponding `.xml` game file in the `/UserData/Games/` folder.  
