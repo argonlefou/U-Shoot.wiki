@@ -15,7 +15,7 @@
  
   <img src="./assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `ShotRedLight.exe`
  
-  <img src="/assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
+  <img src="./assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#available-options))
   
   <img src="./assets/icons/settings.png" style="vertical-align: middle;"> Install unity plugin by clicking `Plugin Installation` button
   
@@ -23,7 +23,7 @@
 
 * Start the game, either by the GUI button <img src="./assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 
-## <img src="/assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
+## <img src="./assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
   * `X Scaling` : Change Axis X scalling computing
   * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
   * `Unity Plugin Installation` : Click this button to copy the necessary files into the selected game folder
