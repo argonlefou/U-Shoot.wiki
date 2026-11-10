@@ -21,7 +21,7 @@
   
   <img src="./assets/icons/settings.png" style="vertical-align: middle;"> Use `Plugin Configuration` button to change settings if needed
 
-* Start the game, either by the GUI button <img src="/assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
+* Start the game, either by the GUI button <img src="./assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 
 ## <img src="./assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
   * `X Scaling` : Change Axis X scalling computing
@@ -55,4 +55,4 @@
 
 ## <img src="./assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Game language can be changed (English or Chineese) in the `TEST` Menu : a 4-digits passcode will be asked, but any value will be accepted.  
-- Checking `Horizontal Screen` patch in [Unity Plugin Settings](#unity-plugin-settings) will result in a lot of unwanted graphics displaying outside the central/vertical area. Use ReShade to apply a bezel to mask those artefacts.
+- Checking `Horizontal Screen` patch in [Unity Plugin Settings](#-unity-plugin-settings) will result in a lot of unwanted graphics displaying outside the central/vertical area. Use ReShade to apply a bezel to mask those artefacts.
