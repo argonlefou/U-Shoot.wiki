@@ -34,6 +34,8 @@ All buttons can have multiple entries registered, whereas `AXES` Input element c
 
 ## Entry element
 
+| Item | Description | 
+|-|-|
 |Device Type|<img src="assets/icons/cursor.png" style="vertical-align: center;"> Regular mouse (relative positionning, will use window cursor position)<br><img src="assets/icons/keyboard.png" style="vertical-align: center;"> Keyboard device<br><img src="assets/icons/pistol.png" style="vertical-align: center;"> Mouse-based lightgun (Absolute positionning)<br><img src="assets/icons/game-controller.png" style="vertical-align: center;"> Joypad/Gamepad based device| 
 |Entry description| Device name (when available) and selected button name |  
 |<img src="assets/icons/Remove.png" style="vertical-align: center;"><br>Remove entry button|Click to remove the selected entry from the list for that Input |  
