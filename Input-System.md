@@ -4,6 +4,7 @@
 
 This Window can be displayed both from a specific game `Inputs` settings or from the main window [Default Inputs](Main-GUI-Window#default-inputs) button.
 
+| Item | Description | 
 | [Category](#input-category) | <img src="assets/Inputs_Category.png" style="vertical-align: bottom;"> |  
 | [Input](#input-element) | <img src="assets/Control_Empty.png" style="vertical-align: bottom;"> | 
 | [Entry](#entry-element) | <img src="assets/Entry.png" style="vertical-align: bottom;"> | 
