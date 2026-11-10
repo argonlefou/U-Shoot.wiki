@@ -113,7 +113,7 @@
   * [Heavy Fire Shattered Spear](./Heavy-Fire----Shattered-Spear)  
   * [The House of the Dead II](./The-House-of-the-Dead-II-(PC))
   * [The House of the Dead III](./The-House-of-the-Dead-III-(PC))
-  * [The House of the Dead : Overkill]  
+  * [The House of the Dead : Overkill](./The-House-of-the-Dead-Overkill)  
   * [The House of the Dead : Remake]
   * [Mad Bullets](./Mad-Bullets)
   * [Operation Wolf Returns](./Operation-Wolf-Returns)
