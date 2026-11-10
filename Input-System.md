@@ -25,7 +25,8 @@ Global input will also contain a custom virtual `EXIT` button to close/quit the 
 Each Input element represents a button or an axis in the game. 
 All buttons can have multiple entries registered, whereas `AXES` Input element can only have one and unique. 
 
-
+| Item | Description | 
+|-|-|
 |Expand/Collapse button|<img src="assets/icons/Empty.png" style="vertical-align: center;"> No entry has been added for that input.<br><img src="assets/icons/Retracted.png" style="vertical-align: center;"> At least one entry has been added for that input, but the group is collapsed. Click it to expand.<br><img src="assets/icons/Expanded.png" style="vertical-align: center;"> At least one entry has been added for that input. Click it to collapse the group.|  
 |<img src="assets/icons/star.png" style="vertical-align: center;"><br>Default Value icon|  If displayed, this means that input already has at least one [Default Value](./Main-GUI-Window#default-inputs) set in the program.<br>Whether the Default Input contains plugged/unplugged/available devices is unknown.|  
 |Input Name| All registered input entries will be displayed below|  
