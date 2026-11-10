@@ -1,3 +1,5 @@
+### Main program Wiki :
+***
 * [Home](./Home)
 * [Installation / Update](./Installation)
 * [Usage](./Usage)
@@ -8,8 +10,7 @@
   * [Game List](./Main-GUI-Window#game-list)
   * [Default Inputs](./Main-GUI-Window#default-inputs)
   * [Default Path](./Main-GUI-Window#default-path)
-  * [Outputs Settings](./Outputs-Settings)
-  
+  * [Outputs Settings](./Outputs-Settings)  
 * [Game Options](./Game-Options)
 * [Input System](./Input-System)
   * [Presentation](./Input-System#presentation)
@@ -18,12 +19,12 @@
   * [Analog Axes Settings](./Input-System#analog-axes-settings)
 * [F.A.Q](./F.A.Q.md)
 
-***
-Game specific wiki :
+*** 
+### Game specific wiki :
 
 ***
 
-* Arcade PC
+* **Arcade PC**
   * [Dino Invasion](./Dino-Invasion)
   * [Drakons Realm Keepers](./Drakons-Realm-Keepers)
   * [Elevator Action Invasion](./Elevator-Action-Invasion)
@@ -42,20 +43,16 @@ Game specific wiki :
   * [Tomb Raider Arcade](./Tomb-Raider-Arcade)
   * [Wild West Shootout](./Wild-West-Shootout)
   * [Wisdom Zombies](./Wisdom-Zombies)
-
-* Game Wax
+* **Game Wax**
   * [Akuma Mortis Immortal](./Akuma-Mortis-Immortal)
-
-* Global VR
+* **Global VR**
   * [Aliens : Extermination](./Aliens-Extermination)
-  * [Fright Fear Land](./Fright-Fear-Land)
- 
-* KONAMI
+  * [Fright Fear Land](./Fright-Fear-Land) 
+* **KONAMI**
   * [Castlevania Arcade](./Castlevania---The-Arcade)
   * [Gashaaaan](./Gashaaaan)
-  * [Gashaaaan Refills](./Gashaaaan-Refills)
- 
-* Lindbergh
+  * [Gashaaaan Refills](./Gashaaaan-Refills) 
+* **Lindbergh**
   * [2Spicy](./Too-Spicy)
   * [Ghost Squad Evolution](./Ghost-Squad-Evolution)
   * [Let's Go Jungle](./Lets-Go-Jungle)
@@ -64,31 +61,22 @@ Game specific wiki :
   * [Rambo](./Rambo.md)
   * [The House of the Dead 4](./The-House-of-the-Dead-4)
   * [The House of the Dead 4 Special](./The-House-of-the-Dead-Special)
-  * [The House of the Dead EX](./The-House-of-the-Dead-EX)
-  
+  * [The House of the Dead EX](./The-House-of-the-Dead-EX)  
 * [Model 2](./Model2)
-
-* NAMCO ES3
-  * [Time Crisis 5](./Time-Crisis-5)
-  
-* NAMCO ES4
-  * [Point Blank X](./Point-Blank-X)
-  
+* **NAMCO ES3**
+  * [Time Crisis 5](./Time-Crisis-5)  
+* **NAMCO ES4**
+  * [Point Blank X](./Point-Blank-X)  
 * [Flycast](./Flycast)
-
-* Raw Thrills
+* **Raw Thrills**
   * [Halo Fireteam Raven](./Halo-Fireteam-Raven)
   * [Nerf Arcade](./Nerf-Arcade)
   * [The Walking Dead](./The-Walking-Dead)
- 
-
-* SEGA ALLS
+* **SEGA ALLS**
   * [The House of the Dead : Scarlet Dawn](./The-House-of-the-Dead-Scarlet-Dawn)  
-
-* SEGA Europa-R
-  * [Transformer : Shadow Rising](./Transformers-Shadow-Rising)
-  
-* SEGA Ring System
+* **SEGA Europa-R**
+  * [Transformer : Shadow Rising](./Transformers-Shadow-Rising)  
+* **SEGA Ring System**
   * [Let's Go Island 3D](./Lets-Go-Island-3D)
   * [Medaru No Gunman](./Medaru-No-Gunman)
   * [Operation G.H.O.S.T](./Operation-G.H.O.S.T)
@@ -96,34 +84,29 @@ Game specific wiki :
   * [SEGA Golden Gun](./Sega-Golden-Gun)
   * [Target BRAVO](./Target-Bravo---Operation-G.H.O.S.T)
   * [Transformer : Human Alliance](./Transformers-Human-Alliance)
-
-* SEGA Nu
-  * [Luigi Mansion Arcade](./Luigi-Mansion-Arcade)
-  
+* **SEGA Nu**
+  * [Luigi Mansion Arcade](./Luigi-Mansion-Arcade)  
 * [System 2X6](./System-2X6.md)
-
-* System 357
+* **System 357**
   * [Dark Escape 4D](./Dark-Escape-4D)
   * [Deadstorm Pirates : Special Edition](./Deadstorm-Pirates-Special-Edition)
   * [Sailor-Zombie](./Sailor-Zombie)
-
-* Taito Type X
+* **Taito Type X**
   * [Elevator Action : Death Parade](./Elevator-Action-Death-Parade)
   * [Gaia Attack 4](./Gaia-Attack-4)
   * [Mobile Suite Gundam : Spirits of Zeon](./Mobile-Suite-Gundam---Spirits-of-Zeon)
   * [Haunted Museum](./Haunted-Museum)
   * [Haunted Museum 2](./Haunted-Museum-2)
   * [Musical Gun Gun 2](./Musical-Gun-Gun-2)
-  * [Silent Hill : The Arcade](./Silent-Hill-Arcade)
-  
-* Windows Games
+  * [Silent Hill : The Arcade](./Silent-Hill-Arcade)  
+* **Windows Games**
   * [Alien Disco Safari](./Aliens-Disco-Safari)
   * [Art Is Dead](./Art-Is-Dead)
   * [Big Buck Hunter : Ultimate Trophy](./Big-Buck-Hunter-Ultimate-Trophy)
   * [Blue Estate](./Blue-Estate)
   * [Bug Busters](./Bug-Busters)
   * [Colt's Wild West Shootout](./Colt-Wild-West-Shootout)
-  * [DCOP]
+  * [DCOP](./DCOP)
   * [Friction](./Friction)
   * [Heavy Fire Afghanistan](./Heavy----Fire-Afghanistan)
   * [Heavy Fire Shattered Spear](./Heavy-Fire----Shattered-Spear)  
