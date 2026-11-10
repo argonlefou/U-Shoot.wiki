@@ -41,6 +41,8 @@
   * [Robin Hood](./Robin-Hood)
   * [Skull Of Shadow](./Skull-Of-Shadow)
   * [Tomb Raider Arcade](./Tomb-Raider-Arcade)
+  * [Top Gun](./Top-Gun)
+  * [Top Gun II](./Top-Gun-2)
   * [Wild West Shootout](./Wild-West-Shootout)
   * [Wisdom Zombies](./Wisdom-Zombies)
 * **Game Wax**
