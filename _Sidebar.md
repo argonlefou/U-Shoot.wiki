@@ -17,8 +17,8 @@
   * [Analog Axes Settings](./Input-System#analog-axes-settings)
 * [F.A.Q](./F.A.Q.md)
 
-***
-Game specific wiki :
+*** 
+### Game specific wiki :
 
 ***
 
