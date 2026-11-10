@@ -29,7 +29,7 @@
   * `Unity Plugin Installation` : Click this button to copy the necessary files into the selected game folder
   * `Unity Plugin Configuration` : Click this button to change the available plugin settings
 
-## <img src="/assets/icons/32px/unity.png" style="vertical-align: bottom;"> Unity Plugin settings
+## <img src="./assets/icons/32px/unity.png" style="vertical-align: bottom;"> Unity Plugin settings
   * `Force Resolution` : Check that option to force the game to run the resolution specified below
   * `Resolution Width` : Width of the game windows
   * `Resolution Height` : Height of the game window
