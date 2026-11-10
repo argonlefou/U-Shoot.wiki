@@ -18,10 +18,6 @@
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `BEGame.exe`
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
-  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Install unity plugin by clicking `Plugin Installation` button
-  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Use `Plugin Configuration` button to change settings if needed
 
 * Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 
