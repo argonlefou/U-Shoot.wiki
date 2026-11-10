@@ -21,7 +21,7 @@ To be able to playwith credits, you first have to finish the campaign and unlock
 * Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
-Game data (`TEST MENU` changes, etc..) are located in `%APPDATA%\Sega\Typing of the Dead Overkill`
+Game data are located in `%APPDATA%\Sega\Typing of the Dead Overkill`
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
