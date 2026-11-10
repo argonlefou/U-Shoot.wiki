@@ -28,7 +28,7 @@ Better options are now available to play Model2 games :
 
 ### Q : DemulShooter had Chihiro support, why was it removed ?
 Same reason as above :
-- [XEMU](./https://github.com/Tovarichtch/xemu) now has a fork to run Chihiro games much better than the ols cxbx-reloaded emulator
+- [XEMU](https://github.com/Tovarichtch/xemu) now has a fork to run Chihiro games much better than the ols cxbx-reloaded emulator
 
 *** 
 
