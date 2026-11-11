@@ -18,7 +18,7 @@ FullscreenMode=0
 
   <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed 
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `spiderzsoft`
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `spiderzsoft.exe`
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
 
