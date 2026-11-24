@@ -79,7 +79,7 @@
 * **SEGA Europa-R**
   * [Transformer : Shadow Rising](./Transformers-Shadow-Rising)  
 * **SEGA Ring System**
-  * [Let's Go Island 3D](./Lets-Go-Island-3D)
+  * [Let's Go Island 3D](./Lets-Go-Island---3D)
   * [Medaru No Gunman](./Medaru-No-Gunman)
   * [Operation G.H.O.S.T](./Operation-G.H.O.S.T)
   * [SEGA Dream Raiders](./Sega-Dream-Raiders)
