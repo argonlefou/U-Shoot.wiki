@@ -38,7 +38,7 @@
   * [Night Hunter Arcade II](./Night-Hunter-Arcade-2)
   * [Rabbids Hollywood Arcade](./Rabbids-Hollywood-Arcade)
   * [Raccoon Rampage](./Raccoon-Rampage)
-  * [Robin Hood](./Robin-Hood)
+  * [Robin Hood](./Robin-Hood-Arcade)
   * [Skull Of Shadow](./Skull-Of-Shadow)
   * [Tomb Raider Arcade](./Tomb-Raider-Arcade)
   * [Top Gun](./Top-Gun)
