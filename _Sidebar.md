@@ -96,10 +96,10 @@
 * **Taito Type X**
   * [Elevator Action : Death Parade](./Elevator-Action-Death-Parade)
   * [Gaia Attack 4](./Gaia-Attack-4)
-  * [Mobile Suite Gundam : Spirits of Zeon](./Mobile-Suite-Gundam---Spirits-of-Zeon)
+  * [Mobile Suite Gundam : Spirits of Zeon](./Mobile-Suit-Gundam---Spirits-of-Zeon)
   * [Haunted Museum](./Haunted-Museum)
   * [Haunted Museum 2](./Haunted-Museum-2)
-  * [Musical Gun Gun 2](./Music-Gun-Gun-2)
+  * [Music Gun Gun 2](./Music-Gun-Gun-2)
   * [Silent Hill : The Arcade](./Silent-Hill-Arcade)  
 * **Windows Games**
   * [Alien Disco Safari](./Aliens-Disco-Safari)
