@@ -77,7 +77,7 @@
 * **SEGA ALLS**
   * [The House of the Dead : Scarlet Dawn](./The-House-of-the-Dead-Scarlet-Dawn)  
 * **SEGA Europa-R**
-  * [Transformer : Shadow Rising](./Transformers-Shadow-Rising)  
+  * [Transformer : Shadow Rising](./Transformers---Shadow--Rising) 
 * **SEGA Ring System**
   * [Let's Go Island 3D](./Lets-Go-Island---3D)
   * [Medaru No Gunman](./Medaru-No-Gunman)
