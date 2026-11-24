@@ -72,7 +72,7 @@
 * [Flycast](./Flycast)
 * **Raw Thrills**
   * [Halo Fireteam Raven](./Halo-Fireteam-Raven)
-  * [Nerf Arcade](./Nerf-Arcade)
+  * [Nerf Arcade](./Raw-Thrills-Nerf-Arcade)
   * [The Walking Dead](./The-Walking-Dead)
 * **SEGA ALLS**
   * [The House of the Dead : Scarlet Dawn](./The-House-of-the-Dead-Scarlet-Dawn)  
