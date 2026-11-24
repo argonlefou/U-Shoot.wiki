@@ -54,6 +54,7 @@
   * [Castlevania Arcade](./Castlevania---The-Arcade)
   * [Gashaaaan](./Gashaaaan)
   * [Gashaaaan Refills](./Gashaaaan-Refills) 
+  * [Lethal Enforcers 3](./Lethal-Enforcers-3)
 * **Lindbergh**
   * [2Spicy](./Too-Spicy)
   * [Ghost Squad Evolution](./Ghost-Squad-Evolution)
