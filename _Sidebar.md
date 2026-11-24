@@ -61,9 +61,9 @@
   * [Let's Go Jungle](./Lets-Go-Jungle)
   * [Let's Go Jungle Special](./Lets-Go-Jungle-Special)
   * [Primeval Hunt](./Primeval-Hunt)
-  * [Rambo](./Rambo.md)
+  * [Rambo](./Rambo)
   * [The House of the Dead 4](./The-House-of-the-Dead-4)
-  * [The House of the Dead 4 Special](./The-House-of-the-Dead-Special)
+  * [The House of the Dead 4 Special](./The-House-of-the-Dead-4-Special)
   * [The House of the Dead EX](./The-House-of-the-Dead-EX)  
 * **NAMCO ES3**
   * [Time Crisis 5](./Time-Crisis-5)  
