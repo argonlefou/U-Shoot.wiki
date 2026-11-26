@@ -3,7 +3,7 @@
 <img src="https://img.shields.io/badge/Outputs-YES-brightgreen?style=for-the-badge">
 <img src="https://img.shields.io/badge/Calibration-NOT_NEEDED-brightgreen?style=for-the-badge">
 <br>
-<img src="https://img.shields.io/badge/COMMAND---game=OoperationGhost.xml-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/COMMAND---game=OperationGhost.xml-blue?style=for-the-badge">
 
 >**⚠️ 🏆<br>All credits goes to Flybit (JConfig / RConfig author) for the RingWide and JVS emulation layer,  
 as U-Shoot is using RConfig core and is wrapping controls around it.**
