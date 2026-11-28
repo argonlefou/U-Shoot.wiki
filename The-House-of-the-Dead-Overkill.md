@@ -2,7 +2,7 @@
 <img src="https://img.shields.io/badge/Inputs-NO-red?style=for-the-badge">
 <img src="https://img.shields.io/badge/Outputs-YES-brightgreen?style=for-the-badge">
 <br>
-<img src="https://img.shields.io/badge/COMMAND---game=2Spicy.xml-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/COMMAND---game=Hotdopc.xml-blue?style=for-the-badge">
 <br><br>
 That game only has Outputs support, however U-Shoot will add the possibility to use a key to add Coins. 
 <br>   
