@@ -34,6 +34,11 @@ as U-Shoot is only wrapping it to replace controls.**
   * `X Scaling` : Change Axis X scalling computing
   * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
 
+## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
+Original gun hardware is using an accelerometer sensor to detect the shaking movements.  
+Depending on the lightgun used at home, it might not be possible to simulate that shaking movement by using the speed and position of the gun (as shaking it too much might result in loosing the sensors and the tracking,and not reporting any position at all).  
+For that reason, the `SHAKE` input will be simulated when a player will activate the `RELOAD` input. This is used for reloading the gun and getting out of the ennemies grab with the on-screen QTE
+
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram.bin` files in the game ELF directory
 
