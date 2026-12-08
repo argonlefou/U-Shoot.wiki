@@ -28,7 +28,7 @@
   * [Dino Invasion](./Dino-Invasion)
   * [Drakons Realm Keepers](./Drakons-Realm-Keepers)
   * [Elevator Action Invasion](./Elevator-Action-Invasion)
-  * [Fire Hero](./Fire-Hero)
+  * [Fire Hero 2023](./Fire-Hero)
   * [Galaxy Rangers Arcade](./Galaxy-Rangers-Arcade)
   * [Mars Sortie](./Mars-Sortie)
   * [Mechanical Dinosaur](./Mechanical-Dinosaur)
