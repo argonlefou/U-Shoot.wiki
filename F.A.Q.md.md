@@ -22,17 +22,16 @@ There are a couple of known cases where U-Shoot **_MUST_** have admin privilege 
 The old Model2 emulator is, well.... old. Too old.  
 Better options are now available to play Model2 games :
 - [MAME](https://www.mamedev.org/) can now perfectly emulate that system and offers Raw Input and Output capabilities
-- [SM2-EMU](https://github.com/dmanlfc/sm2-emu) is an even more recent emulator with also Raw Input and Outputs capabilities
+- [Keisho](https://github.com/Keisho-Emu/Keisho) is an even more recent emulator with also Raw Input and Outputs capabilities
 
 *** 
 
 ### Q : DemulShooter had Chihiro support, why was it removed ?
 Same reason as above :
 - [XEMU](https://github.com/Tovarichtch/xemu) now has a fork to run Chihiro games much better than the ols cxbx-reloaded emulator  
-<br>
-Also, there are 2 Decomp versions of Chihiro game worth trying (running fine with a lot of input/outputs features) : 
-- [The House of the Dead III](https://github.com/Kerubu/hotd3-recomp)  
-- [Virtua Cop 3](https://github.com/KG2G/vcop3-recomp)  
+- Also, there are 2 Decomp versions of Chihiro game worth trying (running fine with a lot of input/outputs features) :  
+ [The House of the Dead III](https://github.com/Kerubu/hotd3-recomp)  
+ [Virtua Cop 3](https://github.com/KG2G/vcop3-recomp)  
 
 *** 
 
