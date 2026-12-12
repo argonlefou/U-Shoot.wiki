@@ -54,5 +54,7 @@ Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
-- Only the following `linuxloader.ini` screen modes will be supported by U-Shoot: `1`,`2` and `3`. `0` is the same as `2` and `4` is useless to me. 
+- Only the following `linuxloader.ini` screen modes will be supported by U-Shoot: `1`,`2` and `3`.   
+`0` is the same as `2`
+`4` is not worth it on horizontal screens 
 - The game screen originally uses 4/3 format. If `KEEP_ASPECT_RATIO = true` is set in `linuxloader.ini` file and the Touch Screen not displayed at all, it may be necessary to set U-Shoot `X Scaling` option to `4/3` for that game to properly scale the X Axis and remove offsets created by the left/right black borders
