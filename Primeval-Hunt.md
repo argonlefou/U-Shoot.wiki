@@ -40,7 +40,7 @@ as U-Shoot is only wrapping it to replace controls.**
 ## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
 ### Touch Screen
 The original cabinet is using a 2nd screen (Touch Screen) to allow player to move and do some actions.  
-That screen can be display and emulated by the emulator, based on the `PRIMEVAL_HUNT_SCREEN_MODE` setting in the `linuxloader.ini` file. It's important to set U-Shoot option `Screen Mode` to the same value to properly map the controller aim to the game screens.
+That screen can be display and emulated by the emulator, based on the `PRIMEVAL_HUNT_SCREEN_MODE` setting in the `linuxloader.ini` file. It's important to set U-Shoot [option](#-available-options) `Screen Mode` to the same value to properly map the controller aim to the game screens.
 <br><br>
 To use the touch screen, simply aim to it with P1 or P2 controller and press the `TOUCH SCREEN` system input button. (It can safely be mapped to the same button as the `TRIGGER` player inputs).  
 Gestures and control of the character view angle will not work, but moving and selecting buttons on screen will.   
@@ -55,3 +55,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
 - Only the following `linuxloader.ini` screen modes will be supported by U-Shoot: `1`,`2` and `3`. `0` is the same as `2` and `4` is useless to me. 
+- The game screen originally uses 4/3 format. If `KEEP_ASPECT_RATIO = true` is set in `linuxloader.ini` file and the Touch Screen not displayed at all, it may be necessary to set U-Shoot `X Scaling` option to `4/3` for that game to properly scale the X Axis and remove offsets created by the left/right black borders
