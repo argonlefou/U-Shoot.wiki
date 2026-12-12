@@ -18,7 +18,7 @@ as U-Shoot is only wrapping it to replace controls.**
 
   <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `linuxloader.exe` if none has been already set in the [Default Path](./Main-GUI-Window#default-path) options, or if a specific different path is needed for that game.
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `linuxloader.exe` if none has been already set in the [Default Path](./Main-GUI-Window#default-paths) options, or if a specific different path is needed for that game.
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to the game elf `apacheM.elf`
  
