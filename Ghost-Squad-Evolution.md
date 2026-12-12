@@ -39,3 +39,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- The game screen originally uses 4/3 format. If `KEEP_ASPECT_RATIO = true` is set in `linuxloader.ini` file, it may be necessary to set U-Shoot `X Scaling` option to `4/3` to properly scale the Axis on the screen game and remove offset created by the left/right black borders
