@@ -12,7 +12,7 @@ as U-Shoot is only wrapping it to replace some controls.**
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
-* Download and unpack [LinuxLoader](https://github.com/aderumier/linuxloader/releases)
+* Download and unpack [LinuxLoader fork](https://github.com/aderumier/linuxloader/releases)
 
 * Unpack the game dump somewhere
 
