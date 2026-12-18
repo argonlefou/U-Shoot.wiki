@@ -1,0 +1,90 @@
+<img src="https://img.shields.io/badge/Players-2-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Inputs-YES-brightgreen?style=for-the-badge">
+<img src="https://img.shields.io/badge/Outputs-YES-brightgreen?style=for-the-badge">
+<img src="https://img.shields.io/badge/Calibration-NOT_NEEDED-brightgreen?style=for-the-badge">
+<br>
+<img src="https://img.shields.io/badge/COMMAND---game=BigBuckHDWild.xml-blue?style=for-the-badge">
+
+>**⚠️ 🏆<br>All credits goes to [LinuxLoader](https://github.com/lindbergh-loader/linuxloader) team for the Lindbergh emulation layer,  
+as U-Shoot is only wrapping it to replace some controls.**
+
+>**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.11.0**
+
+## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
+
+* Download and unpack [LinuxLoader](https://github.com/aderumier/linuxloader/releases)
+
+* Unpack the game dump somewhere
+
+* Open `U-Shoot.exe`, and select the game in the GUI :
+
+  <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
+ 
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `linuxloader.exe`
+
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to the game elf `game`
+ 
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set specific game options if needed (see [Available Options](#-available-options))
+
+* Start the game, either by the GUI button <img src="assets/icons/run.png" style="vertical-align: middle;"> or directly with a command line
+
+## <img src="assets/icons/32px/settings.png" style="vertical-align: bottom;"> Available Options
+  * `Game ELF` : Game binary, mandatory to run the linux loader
+  * `LinuxLoader options` : If you are using some custom commandline parameters to run `linuxloader.exe` (ex: `--config` or `--controls` options)
+  * `Hide Console` : Hide the DOS console created by the game
+  * `X Scaling` : Change Axis X scalling computing
+  * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
+
+## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
+Only Gun controller inputs (Trigger, Pump, Aiming) are handled by U-Shoot.  
+Panel inputs are handled in the emulator and can't be modded in a reliable way (emulator-buil-dependant) and as far as I know, can't be edited in any config file (?).
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Default Controls</b>
+  </tr>  
+  
+  <tr>
+    <td align="center"><b>Keyboard Key</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">COIN 1</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">COIN 2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F1</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F2</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">VOLUME UP</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">VOLUME DOWN</td>
+  </tr>   
+</table>
+
+## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
+Game data (`TEST MENU` changes, etc..) are located in the `g5\bbhd\pmuser\adj\save` sub folder in the game main directory
+
+## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
+- Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their Readme for more details
+- Both `1.40` and `1.29` dumps of the game are supported by U-Shoot, although I could not manage to boot version `1.29` with linuxloader (so it's untested)
+- Outputs and gun inputs support should be independant from the version of linuxloader used and not be impacted by an emulator update, but it can't be guaranteed as updates can strip more parts of the game to include it in the loader (making the hooked coded unreachable)
