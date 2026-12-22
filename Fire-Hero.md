@@ -50,8 +50,9 @@
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 
 |**`Local Save`**| **Location** |  
-|✔️|`\xiaofang.ini` |  
-|❌|`d:\xiaofang.ini` |  
+|-|-|   
+|✔️|`\xiaofang.ini` |   
+|❌|`d:\xiaofang.ini` |    
 
 ## <img src="assets/icons/32px/3d.png" style="vertical-align: bottom;"> Graphic enhancements : 
 <img src="https://img.shields.io/badge/ReShade-D3D11.dll-brightgreen"  height="24">
