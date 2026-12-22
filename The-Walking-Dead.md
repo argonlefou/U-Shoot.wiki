@@ -8,6 +8,8 @@
 >**⚠️ 🏆<br>All credits goes to [LinuxLoader](https://github.com/lindbergh-loader/linuxloader) team for the Lindbergh emulation layer,  
 as U-Shoot is only wrapping it to replace controls.**
 
+>**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.11.0**
+
 >**🏆Credits to _handsome_van_ for creating the CrimsonBlood patch file**
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
