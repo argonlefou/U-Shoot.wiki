@@ -1,7 +1,6 @@
 <img src="https://img.shields.io/badge/Players-2-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Inputs-YES-brightgreen?style=for-the-badge">
+<img src="https://img.shields.io/badge/Inputs-NO-red?style=for-the-badge">
 <img src="https://img.shields.io/badge/Outputs-YES-brightgreen?style=for-the-badge">
-<img src="https://img.shields.io/badge/Calibration-NOT_NEEDED-brightgreen?style=for-the-badge">
 <br>
 <img src="https://img.shields.io/badge/COMMAND---game=BigBuckHunterReloaded.xml-blue?style=for-the-badge">
 
