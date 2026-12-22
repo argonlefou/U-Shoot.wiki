@@ -8,6 +8,8 @@
 >**⚠️ 🏆<br>All credits goes to [LinuxLoader](https://github.com/lindbergh-loader/linuxloader) team for the Lindbergh emulation layer,  
 as U-Shoot is only wrapping it to replace controls.**
 
+>**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.11.0**
+
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
 ⚠️That game only runs thanks to an unofficial X64 build of linuxloader emulator  
@@ -15,7 +17,9 @@ Input support is part of U-Shoot and will allow control of gun buttons (Trigger,
 For people having lighguns and beeing able to fully control the game with the Halo-Loader64 input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` [game option](#-available-options)
 
 
-* Download and unpack the emulator and the rom files.
+* Download and unpack [LinuxLoader fork](https://github.com/aderumier/linuxloader/releases)
+
+* Unpack the game dump somewhere
 
 * In the loader `lightguns.ini` file, set inputs buttons
 
