@@ -13,12 +13,9 @@ as U-Shoot is only wrapping it to replace controls.**
 >**🏆Credits to _handsome_van_ for creating the CrimsonBlood patch file**
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
+* Download and unpack [LinuxLoader fork](https://github.com/aderumier/linuxloader/releases)
 
-⚠️That game only runs thanks to an unofficial build of linuxloader emulator
-
-
-
-* Download and unpack the emulator and the rom files.
+* Unpack the game dump somewhere
 
 * In the loader `controls.ini` file, set `SERVICE`, `TEST`, `EXIT`, `COIN` and `START` buttons
 
