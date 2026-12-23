@@ -93,6 +93,14 @@ as U-Shoot is only wrapping it to replace controls.**
     <td align="center"><kbd>F2</kbd></td>
     <td colspan="3" align="center">TEST</td>
   </tr> 
+    <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">VOLUME UP</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">VOLUME DOWN</td>
+  </tr> 
 </table>
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
@@ -100,3 +108,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `g6\aa\pmuser\adj\save
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- Crosshair can be enabed/disabled in the game `TEST` menu (`OPERATOR ADJUSTEMENTS` > `GAME ADJUSTEMENTS` > `SHOOTING MODE`)
