@@ -34,12 +34,70 @@ as U-Shoot is only wrapping it to replace controls.**
   * `TEST Menu` : Run game TEST mode if checked
   * `LinuxLoader options` : If you are using some custom commandline parameters to run `linuxloader.exe` (ex: `--config` or `--controls` options)
   * `Hide Console` : Hide the DOS console created by the game
-  * `No white flash` : Remove the old-school white screen flashing used for CRT lightguns
-  * `X Scaling` : Change Axis X scalling computing
-  * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
+  * `NoCrosshair` : Remove crosshair if checked
+
+## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
+- Inputs are handled in the emulator and can't be modded in a reliable way (emulator-buil-dependant) and as far as I know, can't be edited in any config file (?).
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Default Gun Controls (mouse or mouse-based-lightguns)</b>
+  </tr>  
+  <tr>
+    <td align="center"><b>Mouse Button</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>Left</kbd></td>
+    <td colspan="3" align="center">TRIGGER</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>MIDDLE</kbd></td>
+    <td colspan="3" align="center">GRENADE</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>Right</kbd></td>
+    <td colspan="3" align="center">RELOAD</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Default Panel Controls</b>
+  </tr>  
+  
+  <tr>
+    <td align="center"><b>Keyboard Key</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">COIN 1</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">COIN 2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F1</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F2</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr> 
+</table>
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
-Game data (`TEST MENU` changes, etc..) are located in the `/save` sub directory into the game ELF folder
+Game data (`TEST MENU` changes, etc..) are located in the `g6\aa\pmuser\adj\save` sub folder in the game main directory
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
