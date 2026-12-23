@@ -17,8 +17,6 @@ as U-Shoot is only wrapping it to replace controls.**
 
 * Unpack the game dump somewhere
 
-* In the loader `controls.ini` file, set `SERVICE`, `TEST`, `EXIT`, `COIN` and `START` buttons
-
 * Open `U-Shoot.exe`, and select the game in the GUI :
 
   <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
