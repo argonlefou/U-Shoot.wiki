@@ -42,7 +42,7 @@ as U-Shoot is only wrapping it to replace controls.**
   * `Crimson Blood Patch` : Patch game texture file to replace original blood splatter by red ones
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
-Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram.bin` files in the game ELF directory
+Game data (`TEST MENU` changes, etc..) are located in the `g6\walkingdead\pmuser\aud\save` sub folder in the game ELF directory
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
