@@ -104,7 +104,7 @@ as U-Shoot is only wrapping it to replace controls.**
 </table>
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
-Game data (`TEST MENU` changes, etc..) are located in the `g6\aa\pmuser\adj\save` sub folder in the game main directory
+Game data (`TEST MENU` changes, etc..) are located in the `T4User\aud` sub folder in the game main directory
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
