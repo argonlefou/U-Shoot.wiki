@@ -51,7 +51,7 @@ as U-Shoot is only wrapping it to replace controls.**
     <td colspan="3" align="center">TRIGGER</td>
   </tr>
   <tr>
-    <td align="center"><kbd>MIDDLE</kbd></td>
+    <td align="center"><kbd>Middle</kbd></td>
     <td colspan="3" align="center">GRENADE</td>
   </tr>  
   <tr>
