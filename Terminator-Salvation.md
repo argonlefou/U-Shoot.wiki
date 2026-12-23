@@ -13,13 +13,9 @@ as U-Shoot is only wrapping it to replace controls.**
 
 ⚠️That game only runs thanks to an unofficial build of linuxloader emulator
 
-
-
 * Download and unpack the emulator and the rom files.
 
 * Open `U-Shoot.exe`, and select the game in the GUI :
-
-  <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
  
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `linuxloader.exe` if none has been already set in the [Default Path](./Main-GUI-Window#default-path) options, or if a specific different path is needed for that game.
 
