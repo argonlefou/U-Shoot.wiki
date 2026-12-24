@@ -33,6 +33,11 @@ as U-Shoot is only wrapping it to replace controls.**
   * `TEST Menu` : Run game TEST mode if checked
   * `LinuxLoader options` : If you are using some custom commandline parameters to run `linuxloader.exe` (ex: `--config` or `--controls` options)
   * `Hide Console` : Hide the DOS console created by the game
+  * `Cabinet Type` : To choose between 4 options : 
+    - SUPER DELUXE TETHERED : 4 Players
+    - STANDARD MOUNTED : 2 Players
+    - STANDARD TETHERED : 2 Players
+    - DUAL-SCREEN DELUXE MOUNTED: 4 Players
   * `NoCrosshair` : Remove crosshairs from game if checked
   * `X Scaling` : Change Axis X scalling computing
   * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
@@ -42,3 +47,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `eeprom.bin` and `sram
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- Outputs and gun inputs support should be independant from the version of linuxloader used and not be impacted by an emulator update, but it can't be guaranteed as updates can strip more parts of the game to include it in the loader (making the hooked coded unreachable)
