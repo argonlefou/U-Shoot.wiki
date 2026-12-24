@@ -1,1 +1,1 @@
-U-Shoot v1.4 Wiki - 2026/12/18
+U-Shoot v1.5 Wiki - 2026/12/24
