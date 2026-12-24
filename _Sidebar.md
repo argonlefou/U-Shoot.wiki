@@ -71,10 +71,13 @@
   * [Point Blank X](./Point-Blank-X)  
 * [Flycast](./Flycast)
 * **Raw Thrills**
+  * [Aliens : Armageddon](./Aliens-Armageddon)
   * [Big Buck Hd Wild](./Big-Buck-HD-Wild)
   * [Big Buck Hunter Reloaded](./Big-Buck-Hunter-Reloaded)
   * [Halo Fireteam Raven](./Halo-Fireteam-Raven)
   * [Nerf Arcade](./Raw-Thrills-Nerf-Arcade)
+  * [Target : Terror - GOLD](./Target-Terror-GOLD)
+  * [Terminator Salvation](./Terminator-Salvation)
   * [The Walking Dead](./The-Walking-Dead)
 * **SEGA ALLS**
   * [The House of the Dead : Scarlet Dawn](./The-House-of-the-Dead-Scarlet-Dawn)  
