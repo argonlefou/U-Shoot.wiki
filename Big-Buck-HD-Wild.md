@@ -36,8 +36,9 @@ as U-Shoot is only wrapping it to replace some controls.**
   * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
 
 ## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
-- Only Gun controller inputs (Trigger, Pump, Aiming) are handled by U-Shoot.  
-- Panel inputs are handled in the emulator and can't be modded in a reliable way (emulator-buil-dependant) and as far as I know, can't be edited in any config file (?).
+>⚠️ Only Gun controller inputs (Trigger, Pump, Aiming) are handled by U-Shoot, mainly for devices not working with the genuine loader config file.<br><br>
+>For people having lighguns and beeing able to fully control the game with the linuxloader input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` in the [game options](#-available-options)
+
 <table>
   <tr>
     <td colspan="4" align="center"><b>Default Panel Controls</b>
