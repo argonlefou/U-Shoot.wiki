@@ -8,7 +8,7 @@
 >**⚠️ 🏆<br>All credits goes to [LinuxLoader](https://github.com/lindbergh-loader/linuxloader) team for the Lindbergh emulation layer,  
 as U-Shoot is only wrapping it to replace controls.**
 
->**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.11.0**
+>**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.15.3**
 
 >**🏆Credits to _handsome_van_ for creating the CrimsonBlood patch file**
 
@@ -38,6 +38,53 @@ as U-Shoot is only wrapping it to replace controls.**
   * `X Scaling` : Change Axis X scalling computing
   * `NoInputs` : Disable all inputs mods if checked, keeping only outputs available
   * `Crimson Blood Patch` : Patch game texture file to replace original blood splatter by red ones
+
+## <img src="assets/icons/32px/inputs.png" style="vertical-align: bottom;"> Controls
+>⚠️ Only Gun controller inputs (Trigger, Pump, Aiming) are handled by U-Shoot, mainly for devices not working with the genuine loader config file.<br><br>
+>For people having lighguns and beeing able to fully control the game with the linuxloader input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` in the [game options](#-available-options)
+
+<table>
+  <tr>
+    <td colspan="4" align="center"><b>Default linuxloader Controls</b>
+  </tr>  
+  
+  <tr>
+    <td align="center"><b>Keyboard Key</b></td>
+    <td colspan="3" align="center"><b>Action</b></td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>1</kbd></td>
+    <td colspan="3" align="center">P1 START</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>2</kbd></td>
+    <td colspan="3" align="center">P2 START</td>
+  </tr>  
+  <tr>
+    <td align="center"><kbd>5</kbd></td>
+    <td colspan="3" align="center">COIN 1</td>
+  </tr>
+  <tr>
+    <td align="center"><kbd>6</kbd></td>
+    <td colspan="3" align="center">COIN 2</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F1</kbd></td>
+    <td colspan="3" align="center">SERVICE</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>F2</kbd></td>
+    <td colspan="3" align="center">TEST</td>
+  </tr> 
+  <tr>
+    <td align="center"><kbd>&uarr;</kbd></td>
+    <td colspan="3" align="center">VOLUME UP</td>
+  </tr>   
+  <tr>
+    <td align="center"><kbd>&darr;</kbd></td>
+    <td colspan="3" align="center">VOLUME DOWN</td>
+  </tr>   
+</table>
 
 ## <img src="assets/icons/32px/save.png" style="vertical-align: bottom;"> Savefile location
 Game data (`TEST MENU` changes, etc..) are located in the `g6\walkingdead\pmuser\aud\save` sub folder in the game ELF directory
