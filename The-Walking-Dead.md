@@ -91,3 +91,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `g6\walkingdead\pmuser
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- Outputs and gun inputs support should be independant from the version of linuxloader used and not be impacted by an emulator update, but it can't be guaranteed as updates can strip more parts of the game to include it in the loader (making the hooked coded unreachable)
