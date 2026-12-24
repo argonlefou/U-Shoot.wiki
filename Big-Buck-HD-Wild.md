@@ -41,7 +41,7 @@ as U-Shoot is only wrapping it to replace some controls.**
 
 <table>
   <tr>
-    <td colspan="4" align="center"><b>Default Panel Controls</b>
+    <td colspan="4" align="center"><b>Default linuxloader Controls</b>
   </tr>  
   
   <tr>
