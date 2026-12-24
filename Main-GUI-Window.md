@@ -23,7 +23,7 @@ So, if a default input has 2 buttons linked to it, setting one only button in th
 <br><br>
 See [Input System](./Input-System) wiki page for more details about inputs.
 
-# Default Paths
+# Default Path
 For every emulators listed in that window, it is possible to set a global/default path to be used automaticaly by all games needing it.  
 
 That default path will be used if there is no target path specified in a specific game options.  
