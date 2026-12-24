@@ -9,7 +9,7 @@
   * [Filters](./Main-GUI-Window#filters)
   * [Game List](./Main-GUI-Window#game-list)
   * [Default Inputs](./Main-GUI-Window#default-inputs)
-  * [Default Path](./Main-GUI-Window#default-path)
+  * [Default Path](./Main-GUI-Window#default-paths)
   * [Outputs Settings](./Outputs-Settings)  
 * [Game Options](./Game-Options)
 * [Input System](./Input-System)
