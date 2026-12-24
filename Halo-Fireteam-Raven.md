@@ -12,22 +12,15 @@ as U-Shoot is only wrapping it to replace controls.**
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
-⚠️That game only runs thanks to an unofficial X64 build of linuxloader emulator  
-Input support is part of U-Shoot and will allow control of gun buttons (Trigger, Grenade, Reload) for people having devices not working with the genuine loader config file.<br><br>
-For people having lighguns and beeing able to fully control the game with the Halo-Loader64 input system, it's highly recommended to stick to the original input system and deactivate inputs hack by checking the `NoInputs` [game option](#-available-options)
-
-
 * Download and unpack [LinuxLoader fork](https://github.com/aderumier/linuxloader/releases)
 
 * Unpack the game dump somewhere
-
-* In the loader `lightguns.ini` file, set inputs buttons
 
 * Open `U-Shoot.exe`, and select the game in the GUI :
 
   <img src="assets/icons/inputs.png" style="vertical-align: middle;"> Set game specific Inputs if needed
  
-  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `halo-loader64.exe` if none has been already set in the [Default Path](./Default Path) options, or if a specific different path is needed for that game.
+  <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to `linuxloader.exe` if none has been already set in the [Default Path](./Main-GUI-Window#default-path) options, or if a specific different path is needed for that game.
 
   <img src="assets/icons/settings.png" style="vertical-align: middle;"> Set the path to the game elf `game`
  
