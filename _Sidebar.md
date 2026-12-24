@@ -99,6 +99,7 @@
   * [Deadstorm Pirates : Special Edition](./Deadstorm-Pirates-Special-Edition)
   * [Sailor-Zombie](./Sailor-Zombie)
 * **Taito Type X**
+  * [Block King Ball Shooter](./Block-King-Ball-Shooter)
   * [Elevator Action : Death Parade](./Elevator-Action-Death-Parade)
   * [Gaia Attack 4](./Gaia-Attack-4)
   * [Mobile Suite Gundam : Spirits of Zeon](./Mobile-Suit-Gundam---Spirits-of-Zeon)
