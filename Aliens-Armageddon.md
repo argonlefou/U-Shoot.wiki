@@ -7,7 +7,7 @@
 >**⚠️ 🏆<br>All credits goes to [LinuxLoader](https://github.com/lindbergh-loader/linuxloader) team for the Lindbergh emulation layer,  
 as U-Shoot is only wrapping it to replace controls.**
 
->**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.11.0**
+>**⚠️ <br> Raw Thrills games need an [unofficial forked](https://github.com/aderumier/linuxloader) version of linuxloader to boot.<br>This wiki has been done using build v3.15.3**
 
 ## <img src="assets/icons/32px/computing.png" style="vertical-align: bottom;"> Setup
 
@@ -97,3 +97,4 @@ Game data (`TEST MENU` changes, etc..) are located in the `g6\aa\pmuser\adj\save
 
 ## <img src="assets/icons/32px/notes.png" style="vertical-align: bottom;"> Notes
 - Cursor, display ration, resolution, fullscreen options are in the linuxloader config file, see their wiki for more details
+- Outputs and gun inputs support should be independant from the version of linuxloader used and not be impacted by an emulator update, but it can't be guaranteed as updates can strip more parts of the game to include it in the loader (making the hooked coded unreachable)
